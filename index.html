@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Social Panel</title>
+<title>Saiko Panel</title>
 
 <link rel="stylesheet" href="style.css">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
@@ -11,8 +11,28 @@
 
 <body>
 
+<!-- 🔥 LOADER -->
+<div id="loader" class="loader">
+    <span class="loading-text">INITIALIZING</span>
+</div>
+
+<!-- 🔥 BACKGROUND -->
 <div class="background"></div>
 
+<!-- 🔥 PROFILE -->
+<div class="hero">
+
+    <div class="profile">
+        <img src="profile.jpg" alt="profile">
+        <div class="badge">Profile ✔</div>
+    </div>
+
+    <h1 class="name">Máℜwàn</h1>
+    <div class="tag">SAIKO PROTOCOL</div>
+
+</div>
+
+<!-- 🔥 CARD -->
 <div class="card">
 
     <div class="grid">
@@ -25,12 +45,12 @@
             <span>Instagram</span> <i class="fab fa-instagram"></i>
         </div>
 
-        <div class="btn tiktok" onclick="openLink('https://www.tiktok.com/@_m_a_x_1_2?_r=1&_t=ZT-95zxXLh7vN0')">
-            <span>TikTok</span> <i class="fab fa-tiktok"></i>
-        </div>
-
         <div class="btn whatsapp" onclick="openLink('https://wa.me/+201004333460')">
             <span>WhatsApp</span> <i class="fab fa-whatsapp"></i>
+        </div>
+
+        <div class="btn tiktok" onclick="openLink('https://www.tiktok.com/@_m_a_x_1_2?_r=1&_t=ZT-95zxXLh7vN0')">
+            <span>TikTok</span> <i class="fab fa-tiktok"></i>
         </div>
 
         <div class="btn snapchat" onclick="openLink('https://snapchat.com/t/QrTaJD4u')">
